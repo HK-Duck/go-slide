@@ -16,7 +16,7 @@
 @import "price.css";
 @import "footer.css";
 @import "social-list.css";
-
+@import "move-up.css";
 
 :root {
     --primary: #2C3038;
@@ -29,6 +29,7 @@
     --pink-dark: #A6002F;
 
     --header-z: 1000;
+    --moveup-z: 1010;
 
     --letter-spacing: -3%;
 }

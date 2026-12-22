@@ -10,6 +10,7 @@
 
 .footer-contacts {
     display: flex;
+    align-items: center;
     justify-content: space-between;
     padding: 7.5rem 0;
 
@@ -36,4 +37,40 @@
    &:hover {
     text-decoration: underline;
    }
+}
+
+.footer-info {
+    padding: 4rem 0;
+    border-top: 1px solid #ededed;
+}
+
+.footer-info-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-nav {
+   display: flex; 
+   align-items: center;
+   gap: 3rem;
+}
+
+.footer-nav-link {
+    font-size: 1.6rem;
+    line-height: 1.1;
+    color: var(--gray-text);
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.footer-payments {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    gap: 2rem;
 }
